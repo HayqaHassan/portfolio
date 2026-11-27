@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Design &amp; Identity Portfolio</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: #f4f5f7;
+      color: #18181b;
+      line-height: 1.6;
+    }
+    header {
+      text-align: center;
+      padding: 4.5rem 1.5rem 2rem;
+    }
+    h1 {
+      font-size: 2.35rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    p.subtitle {
+      color: #52525b;
+      margin-top: 0.5rem;
+      font-size: 1rem;
+    }
+    .filters {
+      display: flex;
+      justify-content: center;
+      gap: 0.75rem;
+      margin: 2rem 0 1rem;
+      flex-wrap: wrap;
+    }
+    .filters button {
+      background: #fff;
+      border: 1px solid #d4d4d8;
+      padding: 0.5rem 1.35rem;
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      color: #27272a;
+      transition: all 0.2s ease;
+    }
+    .filters button.active, .filters button:hover {
+      background: #18181b;
+      color: #fff;
+      border-color: #18181b;
+    }
+    .gallery {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 1.5rem 1.5rem 5rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 1.75rem;
+    }
+    .art-card {
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid #e4e4e7;
+      cursor: pointer;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .art-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.06);
+    }
+    .thumb-box {
+      width: 100%;
+      height: 260px;
+      background: #fafafa;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+      border-bottom: 1px solid #f4f4f5;
+    }
+    .thumb-box img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+    }
+    .art-info {
+      padding: 1.1rem 1.25rem;
+    }
+    .art-info h3 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin-bottom: 0.2rem;
+    }
+    .art-info span {
+      font-size: 0.85rem;
+      color: #71717a;
+    }
+    .hidden { display: none; }
+    footer {
+      text-align: center;
+      padding: 2rem 1rem 3rem;
+      color: #71717a;
+      font-size: 0.85rem;
+    }
+    #lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 15, 15, 0.92);
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+      z-index: 1000;
+      cursor: zoom-out;
+    }
+    #lightbox img {
+      max-width: 90%;
+      max-height: 80vh;
+      background: #fff;
+      padding: 1.5rem;
+      border-radius: 8px;
+    }
+    #lightbox-caption {
+      color: #f4f4f5;
+      margin-top: 1rem;
+      font-size: 0.95rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Design &amp; Digital Art</h1>
+    <p class="subtitle">Logo Design, Brand Identity &amp; Promotional Graphics</p>
+    <div class="filters">
+      <button class="active" onclick="filterArt('all', this)">All Projects</button>
+      <button onclick="filterArt('logo', this)">Logos</button>
+      <button onclick="filterArt('branding', this)">Branding &amp; Flyers</button>
+      <button onclick="filterArt('digital', this)">Digital Art</button>
+    </div>
+  </header>
+
+  <main class="gallery">
+    <!-- PROJECT 1: Copy from here down to </div> to add another project -->
+    <div class="art-card" data-category="logo" onclick="openLightbox('images/logo1.png', 'Brand Logo — Vector Identity, 2026')">
+      <div class="thumb-box">
+        <img src="images/logo1.png" alt="Brand Logo">
+      </div>
+      <div class="art-info">
+        <h3>Brand Logo</h3>
+        <span>Logo Design • Vector</span>
+      </div>
+    </div>
+
+    <!-- PROJECT 2: Copy from here down to </div> to add another project -->
+    <div class="art-card" data-category="branding" onclick="openLightbox('images/flyer1.jpg', 'Promotional Flyer — Brand & Print, 2026')">
+      <div class="thumb-box">
+        <img src="images/flyer1.jpg" alt="Promotional Flyer">
+      </div>
+      <div class="art-info">
+        <h3>Promotional Flyer</h3>
+        <span>Branding &amp; Flyers • 2026</span>
+      </div>
+    </div>
+
+    <!-- PROJECT 3: Copy from here down to </div> to add another project -->
+    <div class="art-card" data-category="digital" onclick="openLightbox('images/graphic1.png', 'Digital Graphic — Custom Illustration, 2026')">
+      <div class="thumb-box">
+        <img src="images/graphic1.png" alt="Digital Graphic">
+      </div>
+      <div class="art-info">
+        <h3>Digital Graphic</h3>
+        <span>Digital Art • 2026</span>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 Portfolio
+  </footer>
+
+  <div id="lightbox" onclick="this.style.display='none'">
+    <img id="lightbox-img" src="" alt="Expanded project preview">
+    <p id="lightbox-caption"></p>
+  </div>
+
+  <script>
+    function filterArt(category, btn) {
+      document.querySelectorAll('.filters button').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.querySelectorAll('.art-card').forEach(card => {
+        card.classList.toggle('hidden', category !== 'all' && card.dataset.category !== category);
+      });
+    }
+    function openLightbox(src, caption) {
+      document.getElementById('lightbox-img').src = src;
+      document.getElementById('lightbox-caption').textContent = caption;
+      document.getElementById('lightbox').style.display = 'flex';
+    }
+  </script>
+
+</body>
+</html>
