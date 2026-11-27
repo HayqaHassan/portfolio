@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Design &amp; Identity Portfolio</title>
+  <title>Logo &amp; Brand Identity Portfolio</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -29,14 +29,14 @@
     .filters {
       display: flex;
       justify-content: center;
-      gap: 0.75rem;
+      gap: 0.65rem;
       margin: 2rem 0 1rem;
       flex-wrap: wrap;
     }
     .filters button {
       background: #fff;
       border: 1px solid #d4d4d8;
-      padding: 0.5rem 1.35rem;
+      padding: 0.5rem 1.25rem;
       border-radius: 999px;
       cursor: pointer;
       font-size: 0.9rem;
@@ -53,7 +53,7 @@
       margin: 0 auto;
       padding: 1.5rem 1.5rem 5rem;
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
       gap: 1.75rem;
     }
     .art-card {
@@ -70,7 +70,7 @@
     }
     .thumb-box {
       width: 100%;
-      height: 260px;
+      height: 250px;
       background: #fafafa;
       display: flex;
       align-items: center;
@@ -132,57 +132,95 @@
 <body>
 
   <header>
-    <h1>Design &amp; Digital Art</h1>
-    <p class="subtitle">Logo Design, Brand Identity &amp; Promotional Graphics</p>
+    <h1>Logo &amp; Brand Identity</h1>
+    <p class="subtitle">Combination Marks, Emblems, Mascots &amp; Wordmarks</p>
     <div class="filters">
-      <button class="active" onclick="filterArt('all', this)">All Projects</button>
-      <button onclick="filterArt('logo', this)">Logos</button>
-      <button onclick="filterArt('branding', this)">Branding &amp; Flyers</button>
-      <button onclick="filterArt('digital', this)">Digital Art</button>
+      <button class="active" onclick="filterArt('all', this)">All Works</button>
+      <button onclick="filterArt('combination', this)">Combination Marks</button>
+      <button onclick="filterArt('wordmark', this)">Wordmarks &amp; Icons</button>
+      <button onclick="filterArt('emblem-mascot', this)">Emblems &amp; Mascots</button>
+      <button onclick="filterArt('pictorial-abstract', this)">Pictorial &amp; Abstract</button>
     </div>
   </header>
 
   <main class="gallery">
-    <!-- PROJECT 1: Copy from here down to </div> to add another project -->
-    <div class="art-card" data-category="logo" onclick="openLightbox('images/logo1.png', 'Brand Logo — Vector Identity, 2026')">
-      <div class="thumb-box">
-        <img src="images/logo1.png" alt="Brand Logo">
-      </div>
-      <div class="art-info">
-        <h3>Brand Logo</h3>
-        <span>Logo Design • Vector</span>
-      </div>
+    <div class="art-card" data-category="pictorial-abstract" onclick="openLightbox('logo designs/artvera-swirl-abstract.png', 'Artvera — Abstract Swirl Mark')">
+      <div class="thumb-box"><img src="logo designs/artvera-swirl-abstract.png" alt="Artvera Abstract Swirl"></div>
+      <div class="art-info"><h3>Artvera</h3><span>Abstract Symbol</span></div>
     </div>
 
-    <!-- PROJECT 2: Copy from here down to </div> to add another project -->
-    <div class="art-card" data-category="branding" onclick="openLightbox('images/flyer1.jpg', 'Promotional Flyer — Brand & Print, 2026')">
-      <div class="thumb-box">
-        <img src="images/flyer1.jpg" alt="Promotional Flyer">
-      </div>
-      <div class="art-info">
-        <h3>Promotional Flyer</h3>
-        <span>Branding &amp; Flyers • 2026</span>
-      </div>
+    <div class="art-card" data-category="emblem-mascot" onclick="openLightbox('logo designs/cats-cafe-mascot.png', 'Sweet Cats — Mascot Logo')">
+      <div class="thumb-box"><img src="logo designs/cats-cafe-mascot.png" alt="Sweet Cats Mascot"></div>
+      <div class="art-info"><h3>Sweet Cats</h3><span>Mascot Logo</span></div>
     </div>
 
-    <!-- PROJECT 3: Copy from here down to </div> to add another project -->
-    <div class="art-card" data-category="digital" onclick="openLightbox('images/graphic1.png', 'Digital Graphic — Custom Illustration, 2026')">
-      <div class="thumb-box">
-        <img src="images/graphic1.png" alt="Digital Graphic">
-      </div>
-      <div class="art-info">
-        <h3>Digital Graphic</h3>
-        <span>Digital Art • 2026</span>
-      </div>
+    <div class="art-card" data-category="combination" onclick="openLightbox('logo designs/clean-and-shine-combination-mark.png', 'Clean&Shine — Combination Mark')">
+      <div class="thumb-box"><img src="logo designs/clean-and-shine-combination-mark.png" alt="Clean and Shine Logo"></div>
+      <div class="art-info"><h3>Clean&amp;Shine</h3><span>Combination Mark</span></div>
+    </div>
+
+    <div class="art-card" data-category="combination" onclick="openLightbox('logo designs/coevo-ability-combination-mark.png', 'Coevo Ability — Combination Mark')">
+      <div class="thumb-box"><img src="logo designs/coevo-ability-combination-mark.png" alt="Coevo Ability Logo"></div>
+      <div class="art-info"><h3>Coevo Ability</h3><span>Combination Mark</span></div>
+    </div>
+
+    <div class="art-card" data-category="combination" onclick="openLightbox('logo designs/loaf-botanical-combination.png', 'LOAF — Botanical Combination Mark')">
+      <div class="thumb-box"><img src="logo designs/loaf-botanical-combination.png" alt="LOAF Botanical Logo"></div>
+      <div class="art-info"><h3>LOAF</h3><span>Combination Mark</span></div>
+    </div>
+
+    <div class="art-card" data-category="combination" onclick="openLightbox('logo designs/ostyn-combination-mark.png', 'Ostyn Schilderwerken — Combination Mark')">
+      <div class="thumb-box"><img src="logo designs/ostyn-combination-mark.png" alt="Ostyn Logo"></div>
+      <div class="art-info"><h3>Ostyn</h3><span>Combination Mark</span></div>
+    </div>
+
+    <div class="art-card" data-category="wordmark" onclick="openLightbox('logo designs/pure-momentum-wordmark.png', 'Pure Momentum — Display Wordmark')">
+      <div class="thumb-box"><img src="logo designs/pure-momentum-wordmark.png" alt="Pure Momentum Logo"></div>
+      <div class="art-info"><h3>Pure Momentum</h3><span>Wordmark</span></div>
+    </div>
+
+    <div class="art-card" data-category="wordmark" onclick="openLightbox('logo designs/revolution-auto-wordmark.png', 'Revolution Auto Tire & Service — Wordmark')">
+      <div class="thumb-box"><img src="logo designs/revolution-auto-wordmark.png" alt="Revolution Auto Logo"></div>
+      <div class="art-info"><h3>Revolution Auto</h3><span>Wordmark</span></div>
+    </div>
+
+    <div class="art-card" data-category="wordmark" onclick="openLightbox('logo designs/scope2-wordmark-icon.png', 'SCOPE² — Wordmark with Icon')">
+      <div class="thumb-box"><img src="logo designs/scope2-wordmark-icon.png" alt="SCOPE2 Logo"></div>
+      <div class="art-info"><h3>SCOPE²</h3><span>Wordmark &amp; Icon</span></div>
+    </div>
+
+    <div class="art-card" data-category="wordmark" onclick="openLightbox('logo designs/sunda-wordmark.png', 'SUNDA Entertainment Group — Wordmark')">
+      <div class="thumb-box"><img src="logo designs/sunda-wordmark.png" alt="SUNDA Wordmark"></div>
+      <div class="art-info"><h3>SUNDA</h3><span>Wordmark</span></div>
+    </div>
+
+    <div class="art-card" data-category="combination" onclick="openLightbox('logo designs/sunflower-creations-combination.png', 'Sunflower Creations — Combination Mark')">
+      <div class="thumb-box"><img src="logo designs/sunflower-creations-combination.png" alt="Sunflower Creations Logo"></div>
+      <div class="art-info"><h3>Sunflower Creations</h3><span>Combination Mark</span></div>
+    </div>
+
+    <div class="art-card" data-category="pictorial-abstract" onclick="openLightbox('logo designs/sunflower-pictorial-v2.png', 'Sunflower — Pictorial Mark (v2)')">
+      <div class="thumb-box"><img src="logo designs/sunflower-pictorial-v2.png" alt="Sunflower Pictorial Mark"></div>
+      <div class="art-info"><h3>Sunflower</h3><span>Pictorial Mark</span></div>
+    </div>
+
+    <div class="art-card" data-category="emblem-mascot" onclick="openLightbox('logo designs/tasskraft-emblem.png', 'TASSKRAFT — Emblem Logo')">
+      <div class="thumb-box"><img src="logo designs/tasskraft-emblem.png" alt="TASSKRAFT Emblem"></div>
+      <div class="art-info"><h3>TASSKRAFT</h3><span>Emblem Logo</span></div>
+    </div>
+
+    <div class="art-card" data-category="pictorial-abstract" onclick="openLightbox('logo designs/white-orange-abstract-mark.png', 'Interlocking Shapes — Abstract Mark')">
+      <div class="thumb-box"><img src="logo designs/white-orange-abstract-mark.png" alt="Abstract Mark"></div>
+      <div class="art-info"><h3>Abstract Mark</h3><span>Abstract Symbol</span></div>
     </div>
   </main>
 
   <footer>
-    &copy; 2026 Portfolio
+    &copy; 2026 Logo &amp; Brand Portfolio
   </footer>
 
   <div id="lightbox" onclick="this.style.display='none'">
-    <img id="lightbox-img" src="" alt="Expanded project preview">
+    <img id="lightbox-img" src="" alt="Expanded logo preview">
     <p id="lightbox-caption"></p>
   </div>
 
